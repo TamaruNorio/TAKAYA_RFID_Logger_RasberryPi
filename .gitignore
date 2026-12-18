@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# RFID実測ログ・データ（公開禁止）
+logs/
+data/
+*.log
+*.csv
+*.pcap
+*.pcapng
+
+# ローカル設定・認証情報
+.env
+.env.*
+!.env.example
+config.local.json
+*.key
+*.pem
+
+# OS / editor
+.DS_Store
+.vscode/
