@@ -1,6 +1,6 @@
 # AGENTS.md
 
-この公開リポジトリはTR3XM-SU01＋Raspberry Piの初心者向けRFIDロガー開発用です。設計・レビューはChatGPT、実装・机上試験はCodex、実機操作と最終判断は利用者が行います。
+この公開リポジトリはTR3XM-SU01＋Raspberry Piの初心者向けRFIDロガー開発用です。設計・レビュー・実装・机上試験はChatGPT、実機操作と最終判断は利用者が行います。
 
 ## 必須
 - 実装の根拠は docs/implementation_spec.md。診断スクリプトの実機結果と完成版の実機結果を区別する。
