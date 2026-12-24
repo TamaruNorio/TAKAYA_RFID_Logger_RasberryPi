@@ -1,0 +1,1 @@
+"""TAKAYA RFID common modules."""
