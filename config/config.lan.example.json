@@ -1,0 +1,9 @@
+{
+  "connection": "lan",
+  "host": "192.0.2.1",
+  "tcp_port": 9004,
+  "mode": "cooldown",
+  "cooldown": 5.0,
+  "duration": 10.0,
+  "output_dir": "data"
+}

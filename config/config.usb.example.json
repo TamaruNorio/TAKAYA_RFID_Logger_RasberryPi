@@ -1,0 +1,8 @@
+{
+  "connection": "usb",
+  "port": "/dev/ttyUSB0",
+  "mode": "cooldown",
+  "cooldown": 5.0,
+  "duration": 10.0,
+  "output_dir": "data"
+}
